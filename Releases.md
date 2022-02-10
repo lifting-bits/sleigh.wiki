@@ -1,8 +1,10 @@
 # Creating a Release
 
+When a tag is pushed, the CI will run to create packages that will be uploaded for release.
+
 GitHub can provide automated changelogs on the release page if you use their web interface to do the creation. See here for more details https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release
 
-Only `sleigh_GHIDRA_RELEASE_TYPE=stable` configurations should be uploaded to the release page.
+Only `sleigh_GHIDRA_RELEASE_TYPE=stable` configurations should be uploaded to the release page, as these are the artifacts that belong to a tagged stable version of upstream Ghidra.
 
 ## Tagging
 
