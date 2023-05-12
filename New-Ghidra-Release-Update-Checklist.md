@@ -9,6 +9,6 @@ The following tasks should be performed when upstream makes a new release. Patch
 2. Update [patches](https://github.com/lifting-bits/sleigh/tree/master/src/patches/stable)
 3. Update sleigh specs
 
-    * [`spec_files_stable.cmake`](https://github.com/lifting-bits/sleigh/blob/master/src/spec_files_stable.cmake)
+    * [`spec_files_stable.cmake`](https://github.com/lifting-bits/sleigh/blob/master/src/spec_files_stable.cmake) (Might be able to copy from respective HEAD file)
 4. Update source files that may use `sleigh_RELEASE_IS_HEAD` macro
 5. Update CMake files that may use `sleigh_RELEASE_IS_HEAD` macro
